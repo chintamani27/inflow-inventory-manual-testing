@@ -1,4 +1,4 @@
-# inFlow Inventory – Manual Testing Project
+# Manual Testing Project
 
 ## 📌 Project Overview
 
